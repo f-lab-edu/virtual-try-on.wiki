@@ -1,3 +1,3 @@
-- [[Input Data|Input Data]]
-- [[Custom Dataset|Custom Dataset]]
+- [[Input Data]]
+- [[Custom Dataset]]
 - [[Summary]]
