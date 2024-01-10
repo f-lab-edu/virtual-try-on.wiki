@@ -1,3 +1,3 @@
 - Input Data : DM-VTON과 동일한 데이터셋으로 pretrain 된 모델
-- [[Custom Dataset]]
-- [[Summary]]
+- [[Custom Dataset ]]
+- [[Summary ]]
