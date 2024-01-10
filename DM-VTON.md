@@ -1,3 +1,3 @@
 - [[Input Data]]
-- [[Custom Dataset]]
-- [[Summary]]
+- [[평가 결과1]]
+- [[성능 요약]]
