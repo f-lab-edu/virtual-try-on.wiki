@@ -1,3 +1,3 @@
 - Input Data : DM-VTON과 동일한 데이터셋으로 pretrained
 - [[Demo2]]
-- [[성능 요약]]
+- [[Summary]
